@@ -107,7 +107,11 @@ def documento(html_bytes, meta):
         "> No art. 7º, a EC 141/2026 prevê implementação gradual da jornada semanal (art. 6º) "
         "e vigência diferida da alteração do inciso XV (art. 10, I). "
         "Consulte as [regras e prazos da emenda](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm); "
-        "a redação de 40 horas no inciso XIII não significa aplicação imediata desse limite a todos os contratos.\n"
+        "a redação de 40 horas no inciso XIII não significa aplicação imediata desse limite a todos os contratos.\n\n"
+        "> A compilação inclui as Emendas Constitucionais nº 142/2026 e nº 143/2026; consulte as "
+        "[regras e prazos da EC 142](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm) "
+        "e da [EC 143](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm), pois a vigência "
+        "e a produção de efeitos podem ser diferidas.\n"
     )
     return "# Constituição da República Federativa do Brasil de 1988\n\n" + note + "\n" + converter(source)
 
