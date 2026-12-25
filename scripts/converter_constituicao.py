@@ -126,7 +126,7 @@ def main():
             raise SystemExit("constituicao.md diverge do snapshot e conversor")
         print("constituicao.md reproduzido integralmente do snapshot registrado")
     else:
-        DESTINO.write_text(result, encoding="utf-8")
+        DESTINO.write_text(result, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
